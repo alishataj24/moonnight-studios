@@ -10,9 +10,12 @@
  * 9198… for an Indian mobile. The contact form opens a chat to this
  * number with the enquiry already written.
  */
+/** Public origin. Canonical, sitemap and the footer all use this. */
+export const SITE_ORIGIN = "https://moonnightstudios.online"
+
 export const studio = {
   wordmark: "Moonnight Studios",
-  siteUrl: (import.meta.env.VITE_SITE_URL ?? "").replace(/\/$/, ""),
+  siteUrl: (import.meta.env.VITE_SITE_URL || SITE_ORIGIN).replace(/\/$/, ""),
   email: "moonnightstudios5@gmail.com",
   whatsapp: "919019863943",
   social: [

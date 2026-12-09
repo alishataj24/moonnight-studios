@@ -41,6 +41,11 @@ export function SiteFooter() {
         <span>
           {studio.wordmark} — {year}
         </span>
+        {studio.siteUrl && (
+          <a className="foot-home" href={studio.siteUrl}>
+            {studio.siteUrl.replace(/^https?:\/\//, "")}
+          </a>
+        )}
         {studio.email && <a href={`mailto:${studio.email}`}>{studio.email}</a>}
         <span className="foot-socials">
           {studio.social.map((item) => (

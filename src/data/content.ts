@@ -23,7 +23,8 @@ export const hero = {
    *                whoever wrote the line and not by the measure.
    */
   headline: "Make them|*feel* it.",
-  support: "Realistic AI-powered films and visuals for brands that sell experiences.",
+  support:
+    "Moonnight Studios makes realistic AI-powered films and visuals for brands that sell experiences.",
   cta: "Explore our work",
 }
 
@@ -86,7 +87,7 @@ export const viewpoint = {
 export const about = {
   headline: "We make brands look|worth *experiencing*.",
   support:
-    "An independent creative production house making cinematic films and visuals for ambitious brands.",
+    "Moonnight Studios is an independent creative production house making cinematic films and visuals for ambitious brands.",
   poster: "/images/aranyaka/stills/stone-house.jpg",
   posterSmall: "/images/aranyaka/stills/stone-house-960.webp",
   alt: "A house of stone, plaster and timber held in the shade of mature trees at low sun.",

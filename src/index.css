@@ -364,13 +364,25 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 .wordmark {
-  display: block;
-  width: 4.75rem;
-  line-height: 0;
+  display: grid;
+  justify-items: start;
+  gap: 0.85rem;
+  width: max-content;
+  max-width: 100%;
+  color: var(--ivory);
 }
 .wordmark img {
-  width: 100%;
+  width: 4.75rem;
   height: auto;
+}
+.wordmark-name {
+  max-width: 9rem;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  line-height: 1.45;
+  color: rgba(240, 236, 228, 0.92);
 }
 
 .rail-nav { display: grid; align-content: start; gap: 0.1rem; }
@@ -2605,6 +2617,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   color: rgba(240, 236, 228, 0.62);
 }
 .foot-row a:hover { color: var(--ivory); }
+.foot-home {
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
 .foot-socials {
   display: inline-flex;
   align-items: center;

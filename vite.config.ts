@@ -65,14 +65,17 @@ function sitemap(): Plugin {
     apply: "build",
     closeBundle() {
       const env = loadEnv(process.env.NODE_ENV || "production", process.cwd(), "")
-      const site = (env.VITE_SITE_URL || process.env.VITE_SITE_URL || "").replace(/\/$/, "")
+      const site = (env.VITE_SITE_URL || process.env.VITE_SITE_URL || "https://moonnightstudios.online").replace(
+        /\/$/,
+        "",
+      )
       const out = join(process.cwd(), "dist")
-      if (!site) {
-        writeFileSync(join(out, "robots.txt"), "User-agent: *\nAllow: /\n")
-        return
-      }
+      const lastmod = new Date().toISOString().slice(0, 10)
       const urls = publicPaths
-        .map((path) => `  <url><loc>${site}${path}</loc></url>`)
+        .map(
+          (path) =>
+            `  <url><loc>${site}${path}</loc><lastmod>${lastmod}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>`,
+        )
         .join("\n")
       writeFileSync(
         join(out, "sitemap.xml"),

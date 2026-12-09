@@ -111,7 +111,8 @@ export function SiteRail({
     <>
       <header className="rail">
         <a className="wordmark" href="#top">
-          <img src="/brand/mark.png" alt={studio.wordmark} />
+          <img src="/brand/mark.png" alt="" />
+          <span className="wordmark-name">{studio.wordmark}</span>
         </a>
         <nav className="rail-nav" aria-label="Sections">
           {items}
