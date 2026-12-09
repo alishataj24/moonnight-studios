@@ -19,8 +19,10 @@ export const studio = {
   email: "moonnightstudios5@gmail.com",
   whatsapp: "919019863943",
   social: [
-    { label: "Instagram", href: "https://www.instagram.com/moonnight_studios/" },
+    { label: "Instagram", href: "https://www.instagram.com/nambiarbuilders/" },
     { label: "LinkedIn", href: "https://www.linkedin.com/company/moonnightstudios/" },
+    { label: "YouTube", href: "https://www.youtube.com/@moonnight_studios" },
+    { label: "X", href: "https://x.com/moonnight_stu" },
   ],
 } as const
 

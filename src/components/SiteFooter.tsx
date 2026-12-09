@@ -21,6 +21,24 @@ function SocialIcon({ label }: { label: string }) {
       </svg>
     )
   }
+  if (label === "YouTube") {
+    return (
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <rect x="2.5" y="6" width="19" height="12" rx="3" fill="none" stroke="currentColor" strokeWidth="1.5" />
+        <path fill="currentColor" d="M10.4 9.2v5.6l4.8-2.8-4.8-2.8z" />
+      </svg>
+    )
+  }
+  if (label === "X") {
+    return (
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path
+          fill="currentColor"
+          d="M14.7 10.3 21.4 3h-1.6l-5.8 6.4L9.3 3H3.2l7 9.7L3.2 21h1.6l6.2-6.8 4.9 6.8h6.1l-7.3-10.7zm-2.2 2.4-.7-1-5.7-7.7h2.4l4.6 6.2.7 1 6 8.1h-2.4l-4.9-6.6z"
+        />
+      </svg>
+    )
+  }
   return null
 }
 
