@@ -65,4 +65,13 @@ export const sites: SiteWork[] = [
     logo: "/images/sites/logos/regdeed.png",
     alt: "Regdeed logo",
   },
+  {
+    id: "district25",
+    name: "District 25",
+    href: "https://district25.nambiarbuilders.com/",
+    kind: "Website",
+    line: "Villa-style residences in an integrated township in Bengaluru.",
+    logo: "/images/sites/logos/district25.png",
+    alt: "Nambiar District 25 logo",
+  },
 ]
